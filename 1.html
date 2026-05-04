@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>   
+    <style>
+        .banner{
+            width:auto;
+            height: 70px;
+            background-color: rgb(117, 147, 245);
+        }
+        .link{
+            text-align: center;
+            top:23px;
+            display: block;
+            position: relative;
+        }
+        .link a{
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+        .link a:hover{
+            color: black;
+            transition: all 1s 0s ease;
+        }
+        .icon{
+            position: relative;
+            top:10px;
+            left: 5px;
+            float: left;
+        }
+        .row1{
+            display: flex;
+        }
+        .row2{
+            display: flex;
+        }
+        .container1 .item1 img{width: 290px;
+            height: 150px;
+        }
+        .container2 .item2 img{
+            width: 440px;
+            height: 200px;
+        }
+        .container1{
+            width: auto;
+            height: 400px;
+            background-color: rgb(225, 247, 165);
+            display: block;
+            text-align: center;
+        }
+        .container2{
+            width:auto;
+            height: 400px;
+            background-color: rgb(225, 247, 165);
+            display: block;
+            text-align: center;
+        }
+        .container3{
+            width:auto;
+            height: 400px;
+            background-color: rgb(225, 247, 165);
+            display: block;
+            text-align: center;
+        }
+        .item1{
+            width: 300px;
+            height: 300px;
+            border: 3px solid black;
+            display: inline-block;
+            position: relative;
+            margin: 30px;
+            left: 210px;
+            background-color: rgb(169, 247, 227);
+        }
+        .item2{
+            width: 450px;
+            height: 300px;
+            border: 3px solid black;
+            display: inline-block;
+            position: relative;
+            margin: 30px;
+            left: 237px;
+            background-color: rgb(214, 166, 241);
+        }
+        .container1 .item1 .pic{
+            margin:5px auto;
+        }
+        .container2 .item2 .pic{
+            margin:5px auto;
+        }
+        .footer{
+            background-color: rgb(117, 147, 245);
+            height: 50px;
+            text-align: center;
+            color: white;
+            font-weight: bold;
+            position: relative;
+        }
+        .ad{width: 100px;
+        height: 100px;
+        position: fixed;
+        top: 50px;
+        right: 50px;
+        }
+        .ad img{
+            width: 90px;
+            height: 90px;
+            margin: 2px 2px;
+        }
+        .line{width: auto;
+        height: 50px;
+        background-color: rgb(117, 147, 245);
+        text-align: center;
+        font-weight: bold;
+        padding-top:25px;
+        display: block;
+        position: relative;
+        color: white;
+}
+    </style>     
+</head>
+<body>
+    <div class="ad">
+        <img src="images/minecraft-icon.webp" alt="">
+            </div>
+    <div class="banner" id="#home">
+        <a href="#home" class="icon">
+                <img src="images/icon.ico" width="50" height="50">
+        </a>
+        <div class="link">
+            <a href="#home">首頁</a>
+            <a href="#changelog">版本更新</a>
+            <a href="#about">村莊</a>
+            <a href="#server">伺服器介紹</a>
+            <a href="">空白二</a>
+            <a href="">空白三</a>
+        </div>
+    </div>
+    <div class="container1" id="#changelog">
+        <div class="row1">
+            <div class="item1">
+                <div class="pic">
+                <img src="images/1.21.4.jpg" alt=""></div>
+                <div class="p-text">《Minecraft 1.21.4》更新帶來了多項修復與優化，改善了遊戲性能和穩定性。主要改進了部分生物行為、界面顯示問題，並增強了遊戲世界的互動性。此版本也進行了多個小錯誤修正，提升了玩家體驗。</div></div>
+            <div class="item1">
+                <div class="pic">
+                    <img src="images/1.21.webp" alt=""></div>
+                    <div class="p-text">
+                            《Minecraft 1.21.0》更新引入了新生物和結構，增加了更多探索元素。玩家可以發現新的生物群系和改進的物品系統，還修復了多項Bug，優化了遊戲性能，提升了遊戲的穩定性和遊玩體驗。</div></div>
+            <div class="item1">
+                <div class="pic">
+                    <img src="images/1.20.1.webp" alt="">
+                </div><div class="p-text">
+                        《Minecraft 1.20.0》更新帶來了“探險與發現”主題，新增了多個新生物和結構，包括“盡頭之地”與“竹林村莊”。此外，還引入了更多裝飾性方塊、新的玩家互動方式及生物群系，提升了遊戲內容的多樣性與豐富性。</div></div>
+        </div>
+    </div>
+    <div class="container2" id="about">
+        <div class="row2">
+            <div class="item2">
+                <div class="pic">
+                    <img src="images/villager.jpg" alt="">
+                    <div class="p-text">
+                            《Minecraft》的村莊是由村民居住的生成結構，通常出現在平原、沙漠、雪地等生物群系。村莊包含各種建築，如房屋、農田、磨坊等。玩家可以與村民交易、幫助村莊防禦、或進行建設與探索。</div>
+                </div>
+            </div>
+            <div class="item2">
+                <div class="pic">
+                    <img src="images/villager1.jpg" alt="">
+                    <div class="p-text">
+                            《Minecraft》中的掠奪者前哨站是掠奪者（Pillagers）和其他敵對生物的據點，通常出現在森林、平原等地。這些前哨站有高大的瞭望塔，玩家闖入後會觸發掠奪者攻擊，並可能啟動“掠奪”事件。
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="line" id="server">伺服器介紹</div>
+    <div class="container3">
+        <div class="row3">
+            <div class="item3">
+
+            </div>
+        </div>
+    </div>
+    <footer class="footer">
+            Copyright © Timmy Yue
+    </footer>
+</body>
+</html>
